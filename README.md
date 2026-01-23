@@ -1,5 +1,3 @@
-Please don't hesitate to contribute to this repo!
-
 # Bug Bounty Beginner's Roadmap
 
 Hi! I'm **Ansh Bhawnani**. I am currently working as a Security Engineer and also a part time content creator. I am creating this repository for everyone to contribute as to guide the young and enthusiastic minds for starting their career in bug bounties. More content will be added regularly. Keep following. So let's get started!
@@ -28,10 +26,11 @@ Hi! I'm **Ansh Bhawnani**. I am currently working as a Security Engineer and als
 	 - **Computer Networking**
 		 - https://www.youtube.com/watch?v=0AcpUwnc12E&list=PLkW9FMxqUvyZaSQNQslneeODER3bJCb2K
 		 - https://www.youtube.com/watch?v=qiQR5rTSshw
-		 -https://www.youtube.com/watch?v=L3ZzkOTDins
+		 - https://www.youtube.com/watch?v=L3ZzkOTDins
 		 - https://www.udacity.com/course/computer-networking--ud436
 		 - https://www.coursera.org/professional-certificates/google-it-support
 		 - https://www.udemy.com/course/introduction-to-computer-networks/
+		 - Beej's Guide to Network Programming: https://beej.us/guide/bgnet/
 	 - **Operating Systems**
 		 - https://www.youtube.com/watch?v=z2r-p7xc7c4
 		 - https://www.youtube.com/watch?v=_tCY-c-sPZc
@@ -39,11 +38,13 @@ Hi! I'm **Ansh Bhawnani**. I am currently working as a Security Engineer and als
 		 - https://www.udacity.com/course/introduction-to-operating-systems--ud923
 		 - https://www.udemy.com/course/linux-command-line-volume1/
 		 - https://www.youtube.com/watch?v=v_1zB2WNN14
+		 - Operating Systems: Three Easy Pieces (OSTEP): https://pages.cs.wisc.edu/~remzi/OSTEP/
 	 - **Command Line**
 		 - **Windows:**
 			 - https://www.youtube.com/watch?v=TBBbQKp9cKw&list=PLRu7mEBdW7fDTarQ0F2k2tpwCJg_hKhJQ
 			 - https://www.youtube.com/watch?v=fid6nfvCz1I&list=PLRu7mEBdW7fDlf80vMmEJ4Vw9uf2Gbyc_
 			 - https://www.youtube.com/watch?v=UVUd9_k9C6A
+			 - A Beginner's Guide to the Windows Command Prompt (article): https://www.makeuseof.com/tag/windows-command-prompt-beginners-guide/
 		 - **Linux:**
 			 - https://www.youtube.com/watch?v=fid6nfvCz1I&list=PLRu7mEBdW7fDlf80vMmEJ4Vw9uf2Gbyc_
 			 - https://www.youtube.com/watch?v=UVUd9_k9C6A		 - 
@@ -51,24 +52,39 @@ Hi! I'm **Ansh Bhawnani**. I am currently working as a Security Engineer and als
 			 - https://www.youtube.com/watch?v=2PGnYjbYuUo
 			 - https://www.youtube.com/watch?v=e7BufAVwDiM&t=418s
 			 - https://www.youtube.com/watch?v=bYRfRGbqDIw&list=PLkPmSWtWNIyTQ1NX6MarpjHPkLUs3u1wG&index=4
+			 - The Linux Command Line (book): https://linuxcommand.org/tlcl.php
 	 - **Programming**
+	 > Updated to the latest tutorial
 		 - **C**
-			 - https://www.youtube.com/watch?v=irqbmMNs2Bo
-			 - https://www.youtube.com/watch?v=ZSPZob_1TOk
+			 - C Language Tutorial for Beginners(Hindi): https://www.youtube.com/watch?v=irqbmMNs2Bo
+			 - C Language Tutorial For Beginners In Hindi (With Notes): https://www.youtube.com/watch?v=ZSPZob_1TOk
 			 - https://www.programiz.com/c-programming
+			 - Learn-C.org (interactive tutorial): https://learn-c.org/
+			 - C Programming Full Course for free ⚙️ (English) https://www.youtube.com/watch?v=xND0t1pr3KY
+			 - Harvard's CS50X: https://www.youtube.com/watch?v=SlqjA04_dpk
 		 - **Python**
 			 - https://www.youtube.com/watch?v=ZLga4doUdjY&t=30352s
 			 - https://www.youtube.com/watch?v=gfDE2a7MKjA
 			 - https://www.youtube.com/watch?v=eTyI-M50Hu4
+			 - Google's Python Class: https://developers.google.com/edu/python
+			 - [English] Python Full Course for Beginners: https://www.youtube.com/watch?v=K5KVEU3aaeQ
 		 - **JavaScript**
 			 - https://www.youtube.com/watch?v=-lCF2t6iuUc
 			 - https://www.youtube.com/watch?v=hKB-YGF14SY&t=1486s
 			 - https://www.youtube.com/watch?v=jS4aFq5-91M
+			 - The Modern JavaScript Tutorial: https://javascript.info/
+			 - [English - Personal Fav] JavaScript Tutorial Full Course - Beginner to Pro: https://www.youtube.com/watch?v=EerdGm-ehJQ 
+			 - [Hindi] https://www.youtube.com/watch?v=a-wVHL0lpb0
 		 - **PHP**
 			 - https://www.youtube.com/watch?v=1SnPKhCdlsU
 			 - https://www.youtube.com/watch?v=OK_JCtrrv-c
 			 - https://www.youtube.com/watch?v=T8SEGXzdbYg&t=1329s
-
+			 - Learn-php.org (interactive tutorial): https://www.learn-php.org/
+		- **Bash**
+			 - Bash Scripting Tutorial for Beginners (Freecodecamp): https://www.youtube.com/watch?v=tK9Oc6AEnR4
+			 - Bash for Beginners (Microsoft): https://learn.microsoft.com/en-us/shows/bash-for-beginners/
+			 - NetworkChunk (Personal Fav): https://www.youtube.com/watch?v=SPwyp2NG-bE
+			 - The Complete Bash Scripting Course: https://www.youtube.com/watch?v=Sx9zG7wa4FA
 # Where to learn from?
  
  - **Books**
@@ -81,25 +97,31 @@ Hi! I'm **Ansh Bhawnani**. I am currently working as a Security Engineer and als
 	 - OWASP Testing Guide: https://www.owasp.org/index.php/OWASP_Testing_Project
 	 - Web Hacking 101: https://www.pdfdrive.com/web-hacking-101-e26570613.html
 	 - OWASP Mobile Testing Guide :https://www.owasp.org/index.php/OWASP_Mobile_Security_Testing_Guide
+	 - Hacking: The Art of Exploitation (2nd Edition): https://nostarch.com/hacking2.htm
  - **Writeups**
 	 - Medium: https://medium.com/analytics-vidhya/a-beginners-guide-to-cyber-security-3d0f7891c93a
 	 - Infosec Writeups: https://infosecwriteups.com/?gi=3149891cc73d
 	 - Hackerone Hacktivity: https://hackerone.com/hacktivity
 	 - Google VRP Writeups: https://github.com/xdavidhu/awesome-google-vrp-writeups
+	 - Pentester Land Writeups Directory: https://pentester.land/writeups/
+	 Awesome Bug Bounty Writeups: https://github.com/devanshbatham/Awesome-Bugbounty-Writeups
  - **Blogs and Articles**
 	 - Hacking Articles: https://www.hackingarticles.in/
 	 - Vickie Li Blogs: https://vickieli.dev/
 	 - Bugcrowd Blogs: https://www.bugcrowd.com/blog/
 	 - Intigriti Blogs: https://blog.intigriti.com/
 	 - Portswigger Blogs: https://portswigger.net/blog
+	 - Acunetix Web Security Blog: https://www.acunetix.com/blog/
  - **Forums**
 	 - Reddit: https://www.reddit.com/r/websecurity/
 	 - Reddit: https://www.reddit.com/r/netsec/
 	 - Bugcrowd Discord: https://discord.com/invite/TWr3Brs
+	 - Information Security Stack Exchange: https://security.stackexchange.com/
  - **Official Websites**
 	 - OWASP: https://owasp.org/
 	 - PortSwigger: https://portswigger.net/
 	 - Cloudflare: https://www.cloudflare.com/
+	 - NIST Cybersecurity Framework: https://www.nist.gov/cyberframework
  - **YouTube Channels**
 	 - **English**
 		 - Insider PHD: https://www.youtube.com/c/InsiderPhD
