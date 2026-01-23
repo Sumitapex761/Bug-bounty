@@ -53,8 +53,7 @@ Hi! I'm **Ansh Bhawnani**. I am currently working as a Security Engineer and als
 			 - https://www.youtube.com/watch?v=e7BufAVwDiM&t=418s
 			 - https://www.youtube.com/watch?v=bYRfRGbqDIw&list=PLkPmSWtWNIyTQ1NX6MarpjHPkLUs3u1wG&index=4
 			 - The Linux Command Line (book): https://linuxcommand.org/tlcl.php
-	 - **Programming**
-	 > Updated to the latest tutorial
+	 - **Programming - Updated to the latest tutorials** 
 		 - **C**
 			 - C Language Tutorial for Beginners(Hindi): https://www.youtube.com/watch?v=irqbmMNs2Bo
 			 - C Language Tutorial For Beginners In Hindi (With Notes): https://www.youtube.com/watch?v=ZSPZob_1TOk
